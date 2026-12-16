@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maison Aurelia Hair Atelier | Nişantaşı Lüks Kuaför</title>
+<meta name="description" content="Nişantaşı’nda butik saç atölyesi. Balayage, keratin, gelin saçı ve kişiye özel saç tasarımı. WhatsApp’tan hemen randevu alın.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{ink:'#0E0B09',coal:'#17120F',gold:'#C8A25E',goldl:'#E3C98F',ivory:'#F6F0E6',taupe:'#B8A994'},fontFamily:{serif:['Playfair Display','serif'],sans:['Inter','sans-serif']}}}}
+</script>
+<style>
+html{scroll-behavior:smooth}
+body{background:#0E0B09;color:#F6F0E6}
+.ph{background:linear-gradient(135deg,#2a211a,#17120F 55%,#2a2017);border:1px solid rgba(200,162,94,.18);display:flex;align-items:center;justify-content:center;color:#B8A994;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase}
+.rv{opacity:0;transform:translateY(24px);transition:all .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.gold-line{height:1px;background:linear-gradient(90deg,transparent,#C8A25E,transparent)}
+.btn{background:linear-gradient(135deg,#E3C98F,#C8A25E);color:#0E0B09;font-weight:600;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(200,162,94,.3)}
+</style>
+</head>
+<body class="font-sans antialiased">
+
+<!-- NAV -->
+<header class="fixed top-0 inset-x-0 z-50 bg-ink/85 backdrop-blur border-b border-gold/15">
+  <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+    <a href="#top" class="font-serif text-xl tracking-wide">Maison <span class="text-gold">Aurelia</span></a>
+    <nav class="hidden md:flex gap-8 text-sm text-taupe">
+      <a href="#hizmetler" class="hover:text-gold">Hizmetler</a>
+      <a href="#surec" class="hover:text-gold">Süreç</a>
+      <a href="#galeri" class="hover:text-gold">Galeri</a>
+      <a href="#yorumlar" class="hover:text-gold">Yorumlar</a>
+      <a href="#iletisim" class="hover:text-gold">İletişim</a>
+    </nav>
+    <a href="https://wa.me/905365521797?text=Merhaba%2C%20randevu%20almak%20istiyorum." target="_blank" rel="noopener" class="btn hidden sm:inline-block text-sm px-5 py-2 rounded-full">Randevu Al</a>
+    <button id="mb" aria-label="Menü" class="md:hidden text-gold text-2xl">☰</button>
+  </div>
+  <div id="mm" class="hidden md:hidden bg-coal border-t border-gold/15 px-5 py-4 space-y-3 text-sm">
+    <a href="#hizmetler" class="block">Hizmetler</a><a href="#surec" class="block">Süreç</a><a href="#galeri" class="block">Galeri</a><a href="#yorumlar" class="block">Yorumlar</a><a href="#iletisim" class="block">İletişim</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="top" class="relative min-h-screen flex items-center pt-16 overflow-hidden">
+  <!-- Arka plan görseli: aşağıdaki div'e style="background-image:url(...)" ekle -->
+  <div class="absolute inset-0 bg-cover bg-center" style="background:radial-gradient(ellipse at 75% 30%,rgba(200,162,94,.22),transparent 55%),linear-gradient(180deg,#17120F,#0E0B09)"></div>
+  <div class="relative max-w-6xl mx-auto px-5 py-20 grid md:grid-cols-2 gap-12 items-center">
+    <div>
+      <p class="text-gold text-xs tracking-[.35em] uppercase mb-5">Nişantaşı · Hair Atelier</p>
+      <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl leading-tight">Saçınız için <span class="text-gold italic">size özel</span> bir tasarım.</h1>
+      <p class="mt-6 text-taupe text-lg max-w-md leading-relaxed">Yüz hatlarınıza, tarzınıza ve yaşam temponuza göre planlanan renk ve kesimler. Her seans, ayrılmış süre ve tek uzman ile.</p>
+      <div class="mt-9 flex flex-wrap gap-4">
+        <a href="https://wa.me/905365521797?text=Merhaba%2C%20randevu%20almak%20istiyorum." target="_blank" rel="noopener" class="btn px-8 py-4 rounded-full">WhatsApp ile Randevu Al</a>
+        <a href="#hizmetler" class="px-8 py-4 rounded-full border border-gold/40 text-gold hover:bg-gold/10 transition">Hizmetleri Gör</a>
+      </div>
+      <p class="mt-6 text-sm text-taupe">✦ Randevu onayı genellikle 10 dakika içinde</p>
+    </div>
+    <div class="aspect-[4/5] rounded-t-full max-w-sm mx-auto w-full overflow-hidden border border-gold/30"><img src="img/hero.jpg" alt="Katmanlı kesim ve kumral renk, Maison Aurelia" class="w-full h-full object-cover object-top" fetchpriority="high"></div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="border-y border-gold/15 bg-coal">
+  <div class="max-w-6xl mx-auto px-5 py-10 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+    <div><div class="font-serif text-4xl text-gold"><span data-c="12">0</span>+</div><p class="text-xs text-taupe mt-1 tracking-widest uppercase">Yıllık Deneyim</p></div>
+    <div><div class="font-serif text-4xl text-gold"><span data-c="8500">0</span>+</div><p class="text-xs text-taupe mt-1 tracking-widest uppercase">Mutlu Misafir</p></div>
+    <div><div class="font-serif text-4xl text-gold">4.9<span class="text-xl">/5</span></div><p class="text-xs text-taupe mt-1 tracking-widest uppercase">Google Puanı</p></div>
+    <div><div class="font-serif text-4xl text-gold"><span data-c="95">0</span>%</div><p class="text-xs text-taupe mt-1 tracking-widest uppercase">Geri Dönen Misafir</p></div>
+  </div>
+</section>
+
+<!-- HİZMETLER -->
+<section id="hizmetler" class="py-24">
+  <div class="max-w-6xl mx-auto px-5">
+    <div class="text-center rv">
+      <p class="text-gold text-xs tracking-[.35em] uppercase mb-3">Hizmetler</p>
+      <h2 class="font-serif text-3xl sm:text-4xl">Fiyatlar baştan net, sürpriz yok.</h2>
+      <p class="text-taupe mt-4">Saç boyu ve yoğunluğuna göre nihai fiyat, danışmanlıkta size önceden söylenir.</p>
+    </div>
+    <div class="mt-14 grid md:grid-cols-2 gap-x-14 gap-y-2 rv">
+      <div class="py-5 border-b border-gold/15 flex justify-between gap-4"><div><h3 class="font-medium">Kesim &amp; Şekillendirme</h3><p class="text-sm text-taupe">Analiz, yıkama, kesim ve fön dahil</p></div><span class="text-gold whitespace-nowrap">₺1.800’den</span></div>
+      <div class="py-5 border-b border-gold/15 flex justify-between gap-4"><div><h3 class="font-medium">Profesyonel Fön</h3><p class="text-sm text-taupe">Düz, dalgalı veya hacimli</p></div><span class="text-gold whitespace-nowrap">₺900’den</span></div>
+      <div class="py-5 border-b border-gold/15 flex justify-between gap-4"><div><h3 class="font-medium">Dip Boya</h3><p class="text-sm text-taupe">Kök kapatma, ton eşitleme</p></div><span class="text-gold whitespace-nowrap">₺3.500’den</span></div>
+      <div class="py-5 border-b border-gold/15 flex justify-between gap-4"><div><h3 class="font-medium">Balayage / Ombre</h3><p class="text-sm text-taupe">Doğal geçişli, kişiye özel renk</p></div><span class="text-gold whitespace-nowrap">₺7.500’den</span></div>
+      <div class="py-5 border-b border-gold/15 flex justify-between gap-4"><div><h3 class="font-medium">Keratin Bakımı</h3><p class="text-sm text-taupe">Elektriklenme ve kabarma kontrolü</p></div><span class="text-gold whitespace-nowrap">₺6.500’den</span></div>
+      <div class="py-5 border-b border-gold/15 flex justify-between gap-4"><div><h3 class="font-medium">Olaplex / Onarım Kürü</h3><p class="text-sm text-taupe">Yıpranmış saçlar için derin bakım</p></div><span class="text-gold whitespace-nowrap">₺2.200’den</span></div>
+      <div class="py-5 border-b border-gold/15 flex justify-between gap-4"><div><h3 class="font-medium">Gelin Saçı &amp; Prova</h3><p class="text-sm text-taupe">Prova seansı dahil, özel gün planı</p></div><span class="text-gold whitespace-nowrap">₺9.000’den</span></div>
+      <div class="py-5 border-b border-gold/15 flex justify-between gap-4"><div><h3 class="font-medium">Manikür &amp; Kalıcı Oje</h3><p class="text-sm text-taupe">Bakım ve uygulama</p></div><span class="text-gold whitespace-nowrap">₺1.200’den</span></div>
+    </div>
+    <div class="text-center mt-12 rv"><a href="https://wa.me/905365521797?text=Merhaba%2C%20fiyat%20ve%20randevu%20bilgisi%20almak%20istiyorum." target="_blank" rel="noopener" class="btn px-8 py-4 rounded-full inline-block">Size Uygun Hizmeti Soralım</a></div>
+  </div>
+</section>
+
+<!-- SÜREÇ -->
+<section id="surec" class="py-24 bg-coal border-y border-gold/15">
+  <div class="max-w-6xl mx-auto px-5">
+    <div class="text-center rv">
+      <p class="text-gold text-xs tracking-[.35em] uppercase mb-3">Nasıl Çalışır</p>
+      <h2 class="font-serif text-3xl sm:text-4xl">Randevudan sonuca 4 adım</h2>
+    </div>
+    <div class="mt-14 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="rv p-7 border border-gold/20 rounded-2xl"><div class="font-serif text-gold text-4xl">01</div><h3 class="mt-3 font-medium">WhatsApp’tan yazın</h3><p class="text-sm text-taupe mt-2">Gün ve saat tercihinizi iletin, biz uygun saati onaylayalım.</p></div>
+      <div class="rv p-7 border border-gold/20 rounded-2xl"><div class="font-serif text-gold text-4xl">02</div><h3 class="mt-3 font-medium">Ücretsiz danışmanlık</h3><p class="text-sm text-taupe mt-2">Saç yapınızı analiz eder, net fiyat ve süreyi söyleriz.</p></div>
+      <div class="rv p-7 border border-gold/20 rounded-2xl"><div class="font-serif text-gold text-4xl">03</div><h3 class="mt-3 font-medium">Uzman uygulama</h3><p class="text-sm text-taupe mt-2">Seansınız boyunca tek uzman, ayrılmış süre, premium ürünler.</p></div>
+      <div class="rv p-7 border border-gold/20 rounded-2xl"><div class="font-serif text-gold text-4xl">04</div><h3 class="mt-3 font-medium">Bakım rehberi</h3><p class="text-sm text-taupe mt-2">Evde sonucu korumanız için size özel öneriler.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALERİ -->
+<section id="galeri" class="py-24">
+  <div class="max-w-6xl mx-auto px-5">
+    <div class="text-center rv">
+      <p class="text-gold text-xs tracking-[.35em] uppercase mb-3">Galeri</p>
+      <h2 class="font-serif text-3xl sm:text-4xl">Önce &amp; sonra, gerçek sonuçlar</h2>
+    </div>
+    <div class="mt-12 grid grid-cols-2 md:grid-cols-3 gap-4 rv">
+      <figure class="relative aspect-square rounded-xl overflow-hidden group"><img src="img/g-balayage.jpg" alt="Doğal geçişli balayage sonrası dalgalı saç" loading="lazy" class="w-full h-full object-cover transition duration-700 group-hover:scale-105"><figcaption class="absolute inset-x-0 bottom-0 p-3 text-xs tracking-widest uppercase text-goldl bg-gradient-to-t from-ink/85 to-transparent">Balayage</figcaption></figure>
+      <figure class="relative aspect-square rounded-xl overflow-hidden group"><img src="img/g-updo.jpg" alt="İncili tokalı gelin topuzu" loading="lazy" class="w-full h-full object-cover transition duration-700 group-hover:scale-105"><figcaption class="absolute inset-x-0 bottom-0 p-3 text-xs tracking-widest uppercase text-goldl bg-gradient-to-t from-ink/85 to-transparent">Gelin Topuzu</figcaption></figure>
+      <figure class="relative aspect-square rounded-xl overflow-hidden group"><img src="img/g-cut.jpg" alt="Katmanlı kesim ve kumral renk" loading="lazy" class="w-full h-full object-cover transition duration-700 group-hover:scale-105"><figcaption class="absolute inset-x-0 bottom-0 p-3 text-xs tracking-widest uppercase text-goldl bg-gradient-to-t from-ink/85 to-transparent">Katmanlı Kesim</figcaption></figure>
+      <figure class="relative aspect-square rounded-xl overflow-hidden group"><img src="img/g-crown.jpg" alt="Taçlı gelin saçı ve makyaj" loading="lazy" class="w-full h-full object-cover transition duration-700 group-hover:scale-105"><figcaption class="absolute inset-x-0 bottom-0 p-3 text-xs tracking-widest uppercase text-goldl bg-gradient-to-t from-ink/85 to-transparent">Gelin Tacı</figcaption></figure>
+      <figure class="relative aspect-square rounded-xl overflow-hidden group"><img src="img/g-salon.jpg" alt="Maison Aurelia salon içi" loading="lazy" class="w-full h-full object-cover transition duration-700 group-hover:scale-105"><figcaption class="absolute inset-x-0 bottom-0 p-3 text-xs tracking-widest uppercase text-goldl bg-gradient-to-t from-ink/85 to-transparent">Salonumuz</figcaption></figure>
+      <figure class="relative aspect-square rounded-xl overflow-hidden group"><img src="img/g-smooth.jpg" alt="Düz ve pürüzsüz fön sonucu" loading="lazy" class="w-full h-full object-cover transition duration-700 group-hover:scale-105"><figcaption class="absolute inset-x-0 bottom-0 p-3 text-xs tracking-widest uppercase text-goldl bg-gradient-to-t from-ink/85 to-transparent">Pürüzsüz Bitiş</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- YORUMLAR -->
+<section id="yorumlar" class="py-24 bg-coal border-y border-gold/15">
+  <div class="max-w-6xl mx-auto px-5">
+    <div class="text-center rv">
+      <p class="text-gold text-xs tracking-[.35em] uppercase mb-3">Misafir Yorumları</p>
+      <h2 class="font-serif text-3xl sm:text-4xl">Onlar anlatsın</h2>
+    </div>
+    <div class="mt-12 grid md:grid-cols-3 gap-6">
+      <figure class="rv p-7 border border-gold/20 rounded-2xl"><div class="text-gold">★★★★★</div><blockquote class="mt-3 text-sm text-ivory/90 leading-relaxed">“Balayage için üç salon gezdim, burada ilk kez ne istediğimi gerçekten dinlediler. Renk tam hayalimdeki gibi çıktı.”</blockquote><figcaption class="mt-4 text-xs text-taupe">Elif K. · Balayage</figcaption></figure>
+      <figure class="rv p-7 border border-gold/20 rounded-2xl"><div class="text-gold">★★★★★</div><blockquote class="mt-3 text-sm text-ivory/90 leading-relaxed">“Düğün saçım için prova yaptık, günün sabahı hiç stres yaşamadım. Fiyat da baştan netti.”</blockquote><figcaption class="mt-4 text-xs text-taupe">Zeynep A. · Gelin Saçı</figcaption></figure>
+      <figure class="rv p-7 border border-gold/20 rounded-2xl"><div class="text-gold">★★★★★</div><blockquote class="mt-3 text-sm text-ivory/90 leading-relaxed">“Keratin sonrası saçım aylarca düzgün kaldı. Randevu da WhatsApp’tan dakikalar içinde ayarlandı.”</blockquote><figcaption class="mt-4 text-xs text-taupe">Merve T. · Keratin</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- SSS -->
+<section class="py-24">
+  <div class="max-w-3xl mx-auto px-5">
+    <h2 class="font-serif text-3xl text-center rv">Sık Sorulan Sorular</h2>
+    <div class="mt-10 space-y-3 rv">
+      <details class="border border-gold/20 rounded-xl p-5"><summary class="cursor-pointer font-medium">Randevuyu nasıl alırım?</summary><p class="text-sm text-taupe mt-3">WhatsApp’tan yazmanız yeterli. Uygun gün ve saati sizinle netleştiririz.</p></details>
+      <details class="border border-gold/20 rounded-xl p-5"><summary class="cursor-pointer font-medium">Fiyatlar kesin mi?</summary><p class="text-sm text-taupe mt-3">Listedeki fiyatlar başlangıç fiyatıdır. Saç boyu ve yoğunluğunuza göre nihai tutar, işlem başlamadan önce söylenir.</p></details>
+      <details class="border border-gold/20 rounded-xl p-5"><summary class="cursor-pointer font-medium">Randevuma gelemezsem ne olur?</summary><p class="text-sm text-taupe mt-3">En az 24 saat önce haber vermeniz yeterli, ücretsiz yeni saat veririz.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- İLETİŞİM -->
+<section id="iletisim" class="py-24 bg-coal border-t border-gold/15">
+  <div class="max-w-6xl mx-auto px-5 grid md:grid-cols-2 gap-12 items-center">
+    <div class="rv">
+      <p class="text-gold text-xs tracking-[.35em] uppercase mb-3">İletişim</p>
+      <h2 class="font-serif text-3xl sm:text-4xl">Şimdi randevunuzu ayırın.</h2>
+      <ul class="mt-8 space-y-3 text-taupe text-sm">
+        <li>📍 Teşvikiye Mah., Nişantaşı / Şişli, İstanbul</li>
+        <li>🕙 Pazartesi–Cumartesi 10:00–20:00 · Pazar kapalı</li>
+        <li>💬 WhatsApp: +90 536 552 17 97</li>
+      </ul>
+      <a href="https://wa.me/905365521797?text=Merhaba%2C%20randevu%20almak%20istiyorum." target="_blank" rel="noopener" class="btn mt-9 inline-block px-8 py-4 rounded-full">WhatsApp ile Randevu Al</a>
+    </div>
+    <div class="aspect-video rounded-2xl overflow-hidden border border-gold/20 rv"><img src="img/salon.jpg" alt="Maison Aurelia salon içi" loading="lazy" class="w-full h-full object-cover"></div>
+  </div>
+</section>
+
+<footer class="py-8 text-center text-xs text-taupe border-t border-gold/15">
+  © 2026 Maison Aurelia Hair Atelier · Tüm hakları saklıdır.
+</footer>
+
+<!-- Sabit WhatsApp butonu -->
+<a href="https://wa.me/905365521797?text=Merhaba%2C%20randevu%20almak%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp" class="fixed bottom-5 right-5 z-50 btn w-14 h-14 rounded-full flex items-center justify-center text-2xl shadow-lg">💬</a>
+
+<script>
+document.getElementById('mb').onclick=()=>document.getElementById('mm').classList.toggle('hidden');
+document.querySelectorAll('#mm a').forEach(a=>a.onclick=()=>document.getElementById('mm').classList.add('hidden'));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,t=+el.dataset.c;let n=0;const s=Math.max(1,Math.ceil(t/60));const i=setInterval(()=>{n=Math.min(t,n+s);el.textContent=n.toLocaleString('tr-TR');if(n>=t)clearInterval(i)},25);co.unobserve(el)}),{threshold:.6});
+document.querySelectorAll('[data-c]').forEach(el=>co.observe(el));
+</script>
+</body>
+</html>
